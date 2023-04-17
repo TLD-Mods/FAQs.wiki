@@ -1,0 +1,2 @@
+This is caused by missing .net6 libraries, the link for them can be found in the installation instructions on
+[https://xpazeman.com/tld-mod-list/install.html](https://xpazeman.com/tld-mod-list/install.html)
